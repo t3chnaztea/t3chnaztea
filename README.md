@@ -16,6 +16,7 @@ Small, single-purpose utilities I built to run my own setup: a multi-VLAN networ
 - **[awesome-psn-skills](https://github.com/t3chnaztea/awesome-psn-skills)**: Agent skills + Claude Code plugin for reading that export with a coding agent: produce/refresh the export, read your taste profile, triage your backlog (return vs drop), and rank your wishlist by what you'll actually finish.
 
 ### 🖥️ Home server
+- **[arr-stack-skills](https://github.com/t3chnaztea/arr-stack-skills)**: Agent skills + Claude Code plugin for running a Radarr/Sonarr media stack with a coding agent: API doctrine and the container-path trap, quality profiles and the setting that causes endless upgrade storms, monitoring drift and guarded deletes, the search-to-import chain, and the grab decisions that make your player transcode.
 - **[home-assistant-skills](https://github.com/t3chnaztea/home-assistant-skills)**: Agent skills + Claude Code plugin for running a Home Assistant smart home with a coding agent: SSH/REST connection doctrine, instance mapping, verified automations, price- and LLM-driven triggers.
 - **[dell-ipmi-fan-control](https://github.com/t3chnaztea/dell-ipmi-fan-control)**: Temperature-based IPMI fan control for Dell PowerEdge. Quiet your R-series in a closet.
 - **[plex-preroll-roulette](https://github.com/t3chnaztea/plex-preroll-roulette)**: Weighted-random Plex pre-roll bumpers: occasionally arm a surprise movie intro (FBI warning, feature presentation, countdown).
