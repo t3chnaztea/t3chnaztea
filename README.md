@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/lineup.svg" width="100%" alt="A late-'90s cable TV guide titled TECH NASTY. The clock reads SUN 8:00 PM. The grid scrolls through the channel lineup: 02 Sonic CD (Saturn port), 03 Snatcher (Saturn port), 04 Night Trap (Saturn port), 05 Mario Kart GP 2 (GameCube port), 06 Snatcher Patcher (Sega CD), 07 SpiteTV (Apple TV), 08 Port Any Game (agent skill), 09 Batocera Toolbox, 10 UniFi Skills, 11 Arr Stack Skills, 12 Home Assistant, 13 Fan Control, 14 Pre-Roll Roulette, 15 PSN Stats, 16 Fastfetch HUD.">
+  <img src="assets/channels.svg" width="100%" alt="A late-'90s cable TV guide titled TECH NASTY. The grid scrolls through the channel lineup: 02 Sonic CD (Saturn port), 03 Snatcher (Saturn port), 04 Night Trap (Saturn port), 05 Mario Kart GP 2 (GameCube port), 06 Snatcher Patcher (Sega CD), 07 SpiteTV (Apple TV), 08 Port Any Game (agent skill), 09 Batocera Toolbox, 10 UniFi Skills, 11 Arr Stack Skills, 12 Home Assistant, 13 Fan Control, 14 Pre-Roll Roulette, 15 PSN Stats, 16 Fastfetch HUD.">
 </p>
 
 <p align="center">

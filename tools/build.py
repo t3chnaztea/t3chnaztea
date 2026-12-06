@@ -175,13 +175,6 @@ def build_hero():
     parts.append(t(title, 40 + 6, 58 + 6, 9, MAGENTA))
     parts.append(t(title, 40, 58, 9, YELLOW))
     parts.append(t("RETRO PORTS  .  HOME LAB  .  90S CABLE", 42, 140, 3, CYAN))
-    # Clock, colon blinks.
-    parts.append(f'<rect x="714" y="22" width="226" height="40" fill="{GRID}" stroke="{GRID_HI}" stroke-width="2"/>')
-    parts.append(t("SUN 8", 728, 33, 3, WHITE))
-    parts.append(t(":", 728 + 5 * 18, 33, 3, WHITE, "blink"))
-    parts.append(t("00", 728 + 6 * 18, 33, 3, WHITE))
-    parts.append(t("PM", 728 + 9 * 18 - 4, 33, 3, YELLOW))
-
     # Time header.
     parts.append(f'<rect x="0" y="190" width="{w}" height="44" fill="{GRID_HI}"/>')
     parts.append(t("CH", 24, 205, 2, YELLOW))
@@ -213,9 +206,7 @@ def build_hero():
     style = (
         f".roll{{animation:roll {len(LINEUP) * 2.4}s linear infinite}}"
         f"@keyframes roll{{from{{transform:translateY(0)}}to{{transform:translateY(-{loop}px)}}}}"
-        ".blink{animation:blink 1s steps(1) infinite}"
-        "@keyframes blink{50%{opacity:0}}"
-        "@media (prefers-reduced-motion:reduce){.roll,.blink{animation:none}}"
+        "@media (prefers-reduced-motion:reduce){.roll{animation:none}}"
     )
     sky = (
         '<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">'
@@ -223,7 +214,7 @@ def build_hero():
     )
     doc = svg(w, h, "".join(parts), chars, style, "tech nasty cable guide")
     doc = doc.replace("<defs>", "<defs>" + sky, 1)
-    (OUT / "lineup.svg").write_text(doc)
+    (OUT / "channels.svg").write_text(doc)
 
 
 def build_bar(name, label, right=""):
