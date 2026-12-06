@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/guide.svg" width="100%" alt="A late-'90s cable TV guide titled TECH NASTY. The clock reads SUN 8:00 PM. The grid scrolls through the channel lineup: 02 Sonic CD (Saturn port), 03 Snatcher (Saturn port), 04 Snatcher Patcher (Sega CD), 05 SpiteTV (Apple TV), 06 Port Any Game (agent skill), 07 Batocera Toolbox, 08 UniFi Skills, 09 Arr Stack Skills, 10 Home Assistant, 11 Fan Control, 12 Pre-Roll Roulette, 13 PSN Stats, 14 Fastfetch HUD.">
+  <img src="assets/lineup.svg" width="100%" alt="A late-'90s cable TV guide titled TECH NASTY. The clock reads SUN 8:00 PM. The grid scrolls through the channel lineup: 02 Sonic CD (Saturn port), 03 Snatcher (Saturn port), 04 Night Trap (Saturn port), 05 Mario Kart GP 2 (GameCube port), 06 Snatcher Patcher (Sega CD), 07 SpiteTV (Apple TV), 08 Port Any Game (agent skill), 09 Batocera Toolbox, 10 UniFi Skills, 11 Arr Stack Skills, 12 Home Assistant, 13 Fan Control, 14 Pre-Roll Roulette, 15 PSN Stats, 16 Fastfetch HUD.">
 </p>
 
 <p align="center">
@@ -24,6 +24,18 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 <a href="https://github.com/t3chnaztea/snatcher-saturn"><img src="assets/tile-snatcher-saturn.png" width="100%" alt="Snatcher for Sega Saturn. Mika at JUNKER headquarters."></a><br>
 <b><a href="https://github.com/t3chnaztea/snatcher-saturn">Snatcher for Sega Saturn</a></b><br>
 <sub>The English Sega CD edition, running as a Saturn game. All 1,162 voice cues and all 20 audio tracks match the original disc. Stunner light gun on port 2. All 3 acts finished in Beetle Saturn. A real Saturn is next. <a href="https://t3chnaztea.github.io/snatcher-saturn/">Patch your disc</a></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/t3chnaztea/night-trap-saturn"><img src="assets/tile-night-trap-saturn.png" width="100%" alt="Night Trap for Sega Saturn. The entryway camera."></a><br>
+<b><a href="https://github.com/t3chnaztea/night-trap-saturn">Night Trap for Sega Saturn</a></b><br>
+<sub>The Sega CD 32X edition as a native Saturn port. Your two discs supply the footage and the voices. All 95 Augers caught in Beetle Saturn. A real Saturn is next. <a href="https://t3chnaztea.github.io/night-trap-saturn/">Build your discs</a></sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube"><img src="assets/tile-mario-kart-gp2-gamecube.png" width="100%" alt="Mario Kart Arcade GP 2 for GameCube, unofficial fan port"></a><br>
+<b><a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube">Mario Kart Arcade GP 2 for GameCube</a></b><br>
+<sub>The arcade game on a GameCube. The cabinet's two extra boards are replaced in software. 3 three-lap races passed in Dolphin at 24 MiB. Single player. A real GameCube is next. <a href="https://t3chnaztea.github.io/mario-kart-gp2-gamecube/">Patch your disc</a></sub>
 </td>
 </tr>
 <tr>

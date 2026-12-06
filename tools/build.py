@@ -140,17 +140,19 @@ MAGENTA = "#ff4fd8"
 LINEUP = [
     ("02", "SONIC CD", "SATURN PORT"),
     ("03", "SNATCHER", "SATURN PORT"),
-    ("04", "SNATCHER PATCHER", "SEGA CD"),
-    ("05", "SPITETV", "APPLE TV"),
-    ("06", "PORT ANY GAME", "AGENT SKILL"),
-    ("07", "BATOCERA TOOLBOX", "ARCADE"),
-    ("08", "UNIFI SKILLS", "NETWORK"),
-    ("09", "ARR STACK SKILLS", "SERVER"),
-    ("10", "HOME ASSISTANT", "SMART HOME"),
-    ("11", "FAN CONTROL", "DELL R-SERIES"),
-    ("12", "PRE-ROLL ROULETTE", "PLEX"),
-    ("13", "PSN STATS", "PLAYSTATION"),
-    ("14", "FASTFETCH HUD", "MACOS"),
+    ("04", "NIGHT TRAP", "SATURN PORT"),
+    ("05", "MARIO KART GP 2", "GAMECUBE PORT"),
+    ("06", "SNATCHER PATCHER", "SEGA CD"),
+    ("07", "SPITETV", "APPLE TV"),
+    ("08", "PORT ANY GAME", "AGENT SKILL"),
+    ("09", "BATOCERA TOOLBOX", "ARCADE"),
+    ("10", "UNIFI SKILLS", "NETWORK"),
+    ("11", "ARR STACK SKILLS", "SERVER"),
+    ("12", "HOME ASSISTANT", "SMART HOME"),
+    ("13", "FAN CONTROL", "DELL R-SERIES"),
+    ("14", "PRE-ROLL ROULETTE", "PLEX"),
+    ("15", "PSN STATS", "PLAYSTATION"),
+    ("16", "FASTFETCH HUD", "MACOS"),
 ]
 
 
@@ -221,7 +223,7 @@ def build_hero():
     )
     doc = svg(w, h, "".join(parts), chars, style, "tech nasty cable guide")
     doc = doc.replace("<defs>", "<defs>" + sky, 1)
-    (OUT / "guide.svg").write_text(doc)
+    (OUT / "lineup.svg").write_text(doc)
 
 
 def build_bar(name, label, right=""):
@@ -242,10 +244,12 @@ def build_bar(name, label, right=""):
 CARDS = [
     ("sonic-cd-saturn", "02", "SONIC CD", "SATURN", "sonic-social.png", "center"),
     ("snatcher-saturn", "03", "SNATCHER", "SATURN", "sn-60.png", "north"),
-    ("snatcher-uncut-segacd", "04", "SNATCHER PATCHER", "SEGA CD", "uncut-oh-right.png", "center"),
-    ("spitetv", "05", "SPITETV", "FREE", "spite-6.png", "north"),
-    ("port-any-game-anywhere", "06", "PORT ANY GAME", "SKILL", "paga.png", "north"),
-    ("batocera-toolbox", "07", "BATOCERA TOOLBOX", "ARCADE", "bt-main.png", "north"),
+    ("night-trap-saturn", "04", "NIGHT TRAP", "SATURN", "nt-src.png", "center"),
+    ("mario-kart-gp2-gamecube", "05", "MARIO KART GP 2", "GAMECUBE", "mk-src.png", "center"),
+    ("snatcher-uncut-segacd", "06", "SNATCHER PATCHER", "SEGA CD", "uncut-oh-right.png", "center"),
+    ("spitetv", "07", "SPITETV", "FREE", "spite-6.png", "north"),
+    ("port-any-game-anywhere", "08", "PORT ANY GAME", "SKILL", "paga.png", "north"),
+    ("batocera-toolbox", "09", "BATOCERA TOOLBOX", "ARCADE", "bt-main.png", "north"),
 ]
 
 
