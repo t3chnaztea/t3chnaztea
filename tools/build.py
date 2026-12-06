@@ -245,7 +245,7 @@ CARDS = [
     ("sonic-cd-saturn", "02", "SONIC CD", "SATURN", "sonic-social.png", "center"),
     ("snatcher-saturn", "03", "SNATCHER", "SATURN", "sn-60.png", "north"),
     ("night-trap-saturn", "04", "NIGHT TRAP", "SATURN", "nt-src.png", "center"),
-    ("mario-kart-gp2-gamecube", "05", "MARIO KART GP 2", "GAMECUBE", "mk-src.png", "center"),
+    ("mario-kart-gp2", "05", "MARIO KART GP 2", "GAMECUBE", "mk-src.png", "center"),
     ("snatcher-uncut-segacd", "06", "SNATCHER PATCHER", "SEGA CD", "uncut-oh-right.png", "center"),
     ("spitetv", "07", "SPITETV", "FREE", "spite-6.png", "north"),
     ("port-any-game-anywhere", "08", "PORT ANY GAME", "SKILL", "paga.png", "north"),

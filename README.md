@@ -33,7 +33,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 <sub>The Sega CD 32X edition as a native Saturn port. Your two discs supply the footage and the voices. All 95 Augers caught in Beetle Saturn. A real Saturn is next. <a href="https://t3chnaztea.github.io/night-trap-saturn/">Build your discs</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube"><img src="assets/tile-mario-kart-gp2-gamecube.png" width="100%" alt="Mario Kart Arcade GP 2 for GameCube, unofficial fan port"></a><br>
+<a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube"><img src="assets/tile-mario-kart-gp2.png" width="100%" alt="Mario Kart Arcade GP 2 in Dolphin. Mario on the Yoshi Park 1 podium."></a><br>
 <b><a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube">Mario Kart Arcade GP 2 for GameCube</a></b><br>
 <sub>The arcade game on a GameCube. The cabinet's two extra boards are replaced in software. 3 three-lap races passed in Dolphin at 24 MiB. Single player. A real GameCube is next. <a href="https://t3chnaztea.github.io/mario-kart-gp2-gamecube/">Patch your disc</a></sub>
 </td>
