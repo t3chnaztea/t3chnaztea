@@ -64,16 +64,6 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 </tr>
 </table>
 
-<img src="assets/bar-status.svg" width="100%" alt="Now">
-
-| Now | Next |
-|---|---|
-| **Sonic CD v0.084**, a MiSTer prerelease. 217 full checks passed in software. Nobody's run it on a console yet. | **Snatcher on a real Saturn**, captured to video. |
-| **Night Trap v0.1.0-rc1** for Saturn. All 95 Augers caught in Beetle Saturn. No console run yet. | **Night Trap on a real Saturn**, with a SAROO. |
-| **SpiteTV 1.3.3** on the App Store. | **Sonic CD v0.084** on real hardware. |
-
-<sub>Updated by hand. Last change: Dec 6, 2026.</sub>
-
 <img src="assets/bar-homelab.svg" width="100%" alt="Home lab">
 
 <details>
