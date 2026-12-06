@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Home_lab-UniFi_·_TrueNAS_·_HA-5ff3ff?style=for-the-badge&logo=homeassistant&logoColor=5ff3ff&labelColor=070b2e" alt="Home lab: UniFi, TrueNAS, Home Assistant">
 </p>
 
-I've done software for a living for 18 years. The rest of the time I build stuff I wanted as a kid, like Sonic CD running natively on a Saturn. My kids think it's cool, which is the best review I get. Code's mostly AI-assisted. The judgment and the real-hardware testing are mine. Spare evenings, spare hardware, ADHD.
+I've done software for a living for 18 years. The rest of the time I build stuff I wanted as a kid, like Sonic CD running natively on a Saturn. My kids think it's cool, which is the best review I get. Most of the code is AI work. The goal is to keep the artistic intent intact, and I test on real hardware. Spare evenings, spare hardware, ADHD.
 
 <img src="assets/bar-lineup.svg" width="100%" alt="Channel lineup">
 
@@ -57,6 +57,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 | Now airing | Coming up next |
 |---|---|
 | **Sonic CD v0.084**, a MiSTer prerelease. 217 full checks passed in software. Nobody's run it on a console yet. | **Snatcher on a real Saturn**, captured to video. |
+| **Night Trap v0.1.0-rc1** for Saturn. All 95 Augers caught in Beetle Saturn. No console run yet. | **Night Trap on a real Saturn**, with a SAROO. |
 | **SpiteTV 1.3.3** on the App Store. | **Sonic CD v0.084** on real hardware. |
 
 <sub>Updated by hand. Last change: Dec 6, 2026.</sub>
