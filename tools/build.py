@@ -147,15 +147,13 @@ SHELF = [
     ("PORT ANY GAME", "SKILL"),
     ("BATOCERA TOOLBOX", "ARCADE"),
 ]
-SHELF_CODE = ["#0057b8", "#6d2077", "#c8102e", "#f5c400", "#00857d", "#e4007c", "#3f9c35", "#ff6a13"]
-SHELF_BODY = ["#2b2b2b", "#bfc1bd", "#141414", "#e9e9e6"]
 
 
 def build_hero():
     """Header: wordmark and a shelf of project spines. Rendered to PNG because it uses
     system fonts (DIN Condensed, Helvetica Neue), which an SVG on GitHub can't carry."""
     w, h = 1280, 320
-    grey, ink, haz = "#d7d8d4", "#141414", "#f5c400"
+    ink, haz, light = "#141414", "#f5c400", "#f2f2ef"
     x0, sw, gap, top, hgt = 640, 72, 6, 36, 248
     bot = top + hgt
 
@@ -167,32 +165,28 @@ def build_hero():
         return (f'<text transform="translate({x} {y}) rotate(-90)" font-family="Helvetica Neue" '
                 f'font-size="{size}" font-weight="{weight}" fill="{fill}" letter-spacing="{ls}">{s}</text>')
 
-    b = [f'<rect width="{w}" height="{h}" fill="{grey}"/>']
+    b = [f'<rect width="{w}" height="{h}" fill="{haz}"/>']
     b.append(tx(f"TN 01 - TN {len(SHELF):02d}", 48, 44, "Helvetica Neue", 12, ink, "bold", 3))
-    b.append(tx("TECH NASTY", 44, 156, "DIN Condensed", 118, ink, "bold", 1))
-    b.append(f'<rect x="48" y="170" width="520" height="3" fill="{ink}"/>')
-    b.append(tx("RETRO PORTS AND HOME LAB TOOLS", 48, 200, "Helvetica Neue", 15, ink, "500", 4.2))
-    for k, c in enumerate(SHELF_CODE):
-        b.append(f'<rect x="{48 + k * 26}" y="226" width="20" height="20" fill="{c}"/>')
+    b.append(tx("T3CH_NASTY", 44, 156, "DIN Condensed", 118, ink, "bold", 1))
+    b.append(f'<rect x="48" y="186" width="520" height="3" fill="{ink}"/>')
+    b.append(tx("RETRO PORTS AND HOME LAB TOOLS", 48, 216, "Helvetica Neue", 15, ink, "500", 4.2))
+    b.append('<rect x="48" y="238" width="200" height="20" fill="url(#haz)"/>')
     for i, (name, tag) in enumerate(SHELF):
         x = x0 + i * (sw + gap)
-        body = SHELF_BODY[i % 4]
-        fg = "#f2f2ef" if body in ("#2b2b2b", "#141414") else ink
+        body, fg = (ink, light) if i % 2 == 0 else (light, ink)
         b.append(f'<rect x="{x}" y="{top}" width="{sw}" height="{hgt}" fill="{body}"/>')
-        b.append(f'<rect x="{x}" y="{top}" width="{sw}" height="12" fill="{SHELF_CODE[i]}"/>')
         b.append(tx(f"TN {i + 1:02d}", x + sw / 2, top + 38, "Helvetica Neue", 11, fg, "bold", 1.5, 'text-anchor="middle"'))
         b.append(f'<rect x="{x + 12}" y="{top + 48}" width="{sw - 24}" height="1.5" fill="{fg}"/>')
         b.append(vt(name, x + 31, bot - 14, 14.5, fg, "bold", 0.8))
         b.append(vt(tag, x + 55, bot - 14, 10.5, fg, "500", 3))
-    b.append(f'<rect x="0" y="{bot}" width="{w}" height="{h - bot}" fill="url(#haz)"/>')
-    b.append(f'<rect x="0" y="{bot}" width="{w}" height="3" fill="{ink}"/>')
+    b.append(f'<rect x="0" y="{bot}" width="{w}" height="{h - bot}" fill="{ink}"/>')
     doc = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><defs>'
-           '<pattern id="haz" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
-           f'<rect width="40" height="40" fill="{haz}"/><rect width="20" height="40" fill="{ink}"/></pattern></defs>'
+           '<pattern id="haz" width="20" height="20" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+           f'<rect width="20" height="20" fill="{haz}"/><rect width="10" height="20" fill="{ink}"/></pattern></defs>'
            f'{"".join(b)}</svg>')
-    out = OUT / "shelf.png"
+    out = OUT / "header.png"
     with tempfile.TemporaryDirectory() as d:
-        src = pathlib.Path(d) / "shelf.svg"
+        src = pathlib.Path(d) / "header.svg"
         src.write_text(doc)
         subprocess.run(["rsvg-convert", "-w", str(w * 2), str(src), "-o", str(out)], check=True)
     subprocess.run(["exiftool", "-q", "-all=", "-overwrite_original", str(out)], check=True)
