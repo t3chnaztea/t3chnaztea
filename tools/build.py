@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the profile art: the guide hero, project cards and section bars.
+"""Build the profile art: the shelf header, project cards and section bars.
 
 Everything renders locally and gets committed. No services, no Actions.
 
@@ -136,85 +136,66 @@ WHITE = "#f4f6ff"
 CYAN = "#5ff3ff"
 MAGENTA = "#ff4fd8"
 
-# (channel, show, note) rows in the hero guide. Order = channel number.
-LINEUP = [
-    ("02", "SONIC CD", "SATURN PORT"),
-    ("03", "SNATCHER", "SATURN PORT"),
-    ("04", "NIGHT TRAP", "SATURN PORT"),
-    ("05", "MARIO KART GP 2", "GAMECUBE PORT"),
-    ("06", "SNATCHER PATCHER", "SEGA CD"),
-    ("07", "SPITETV", "APPLE TV"),
-    ("08", "PORT ANY GAME", "AGENT SKILL"),
-    ("09", "BATOCERA TOOLBOX", "ARCADE"),
-    ("10", "UNIFI SKILLS", "NETWORK"),
-    ("11", "ARR STACK SKILLS", "SERVER"),
-    ("12", "HOME ASSISTANT", "SMART HOME"),
-    ("13", "FAN CONTROL", "DELL R-SERIES"),
-    ("14", "PRE-ROLL ROULETTE", "PLEX"),
-    ("15", "PSN STATS", "PLAYSTATION"),
-    ("16", "FASTFETCH HUD", "MACOS"),
+# (title, platform) spines on the header shelf, in shelf order.
+SHELF = [
+    ("SONIC CD", "SATURN"),
+    ("SNATCHER", "SATURN"),
+    ("NIGHT TRAP", "SATURN"),
+    ("MARIO KART GP 2", "GAMECUBE"),
+    ("SNATCHER PATCHER", "SEGA CD"),
+    ("SPITETV", "APPLE TV"),
+    ("PORT ANY GAME", "SKILL"),
+    ("BATOCERA TOOLBOX", "ARCADE"),
 ]
+SHELF_CODE = ["#0057b8", "#6d2077", "#c8102e", "#f5c400", "#00857d", "#e4007c", "#3f9c35", "#ff6a13"]
+SHELF_BODY = ["#2b2b2b", "#bfc1bd", "#141414", "#e9e9e6"]
 
 
 def build_hero():
-    w, h = 960, 540
-    row_h = 46
-    top = 236  # first grid row
-    view_h = h - top
-    chars = set()
-    parts = []
+    """Header: wordmark and a shelf of project spines. Rendered to PNG because it uses
+    system fonts (DIN Condensed, Helvetica Neue), which an SVG on GitHub can't carry."""
+    w, h = 1280, 320
+    grey, ink, haz = "#d7d8d4", "#141414", "#f5c400"
+    x0, sw, gap, top, hgt = 640, 72, 6, 36, 248
+    bot = top + hgt
 
-    def t(s, *a, **k):
-        chars.update(s.upper())
-        return text(s, *a, **k)
+    def tx(s, x, y, font, size, fill, weight, ls, extra=""):
+        return (f'<text x="{x}" y="{y}" font-family="{font}" font-size="{size}" font-weight="{weight}" '
+                f'fill="{fill}" letter-spacing="{ls}" {extra}>{s}</text>')
 
-    # Top half: station ID.
-    parts.append(f'<rect width="{w}" height="{h}" fill="{NAVY}"/>')
-    parts.append('<rect x="0" y="0" width="960" height="190" fill="url(#sky)"/>')
-    title = "TECH NASTY"
-    parts.append(t(title, 40 + 6, 58 + 6, 9, MAGENTA))
-    parts.append(t(title, 40, 58, 9, YELLOW))
-    parts.append(t("RETRO PORTS  .  HOME LAB  .  90S CABLE", 42, 140, 3, CYAN))
-    # Time header.
-    parts.append(f'<rect x="0" y="190" width="{w}" height="44" fill="{GRID_HI}"/>')
-    parts.append(t("CH", 24, 205, 2, YELLOW))
-    for i, label in enumerate(["8:00 PM", "8:30 PM", "9:00 PM", "9:30 PM"]):
-        parts.append(t(label, 176 + i * 196, 205, 2, WHITE))
-    parts.append(f'<rect x="0" y="232" width="{w}" height="4" fill="{YELLOW}"/>')
+    def vt(s, x, y, size, fill, weight, ls):
+        return (f'<text transform="translate({x} {y}) rotate(-90)" font-family="Helvetica Neue" '
+                f'font-size="{size}" font-weight="{weight}" fill="{fill}" letter-spacing="{ls}">{s}</text>')
 
-    # Scrolling grid. Two copies so the loop is seamless.
-    rows = []
-    for copy in range(2):
-        for i, (ch, show, note) in enumerate(LINEUP):
-            y = (copy * len(LINEUP) + i) * row_h
-            rows.append(f'<rect x="0" y="{y}" width="152" height="{row_h - 4}" fill="{GRID}"/>')
-            rows.append(t(ch, 24, y + 12, 3, YELLOW))
-            rows.append(f'<rect x="156" y="{y}" width="540" height="{row_h - 4}" fill="{CELL}"/>')
-            rows.append(t(show, 172, y + 12, 3, WHITE))
-            rows.append(f'<rect x="700" y="{y}" width="260" height="{row_h - 4}" fill="{GRID}"/>')
-            rows.append(t(note, 716, y + 16, 2, CYAN))
-    loop = len(LINEUP) * row_h
-    parts.append(
-        f'<clipPath id="grid"><rect x="0" y="{top}" width="{w}" height="{view_h}"/></clipPath>'
-        f'<g clip-path="url(#grid)"><g transform="translate(0 {top + 4})">'
-        f'<g class="roll">{"".join(rows)}</g></g></g>'
-    )
-
-    parts.append(f'<rect width="{w}" height="{h}" fill="url(#scan)"/>')
-    parts.append(f'<rect width="{w}" height="{h}" fill="url(#vig)"/>')
-
-    style = (
-        f".roll{{animation:roll {len(LINEUP) * 2.4}s linear infinite}}"
-        f"@keyframes roll{{from{{transform:translateY(0)}}to{{transform:translateY(-{loop}px)}}}}"
-        "@media (prefers-reduced-motion:reduce){.roll{animation:none}}"
-    )
-    sky = (
-        '<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">'
-        '<stop offset="0" stop-color="#1b0b4a"/><stop offset="1" stop-color="#07123f"/></linearGradient>'
-    )
-    doc = svg(w, h, "".join(parts), chars, style, "tech nasty cable guide")
-    doc = doc.replace("<defs>", "<defs>" + sky, 1)
-    (OUT / "channels.svg").write_text(doc)
+    b = [f'<rect width="{w}" height="{h}" fill="{grey}"/>']
+    b.append(tx(f"TN 01 - TN {len(SHELF):02d}", 48, 44, "Helvetica Neue", 12, ink, "bold", 3))
+    b.append(tx("TECH NASTY", 44, 156, "DIN Condensed", 118, ink, "bold", 1))
+    b.append(f'<rect x="48" y="170" width="520" height="3" fill="{ink}"/>')
+    b.append(tx("RETRO PORTS AND HOME LAB TOOLS", 48, 200, "Helvetica Neue", 15, ink, "500", 4.2))
+    for k, c in enumerate(SHELF_CODE):
+        b.append(f'<rect x="{48 + k * 26}" y="226" width="20" height="20" fill="{c}"/>')
+    for i, (name, tag) in enumerate(SHELF):
+        x = x0 + i * (sw + gap)
+        body = SHELF_BODY[i % 4]
+        fg = "#f2f2ef" if body in ("#2b2b2b", "#141414") else ink
+        b.append(f'<rect x="{x}" y="{top}" width="{sw}" height="{hgt}" fill="{body}"/>')
+        b.append(f'<rect x="{x}" y="{top}" width="{sw}" height="12" fill="{SHELF_CODE[i]}"/>')
+        b.append(tx(f"TN {i + 1:02d}", x + sw / 2, top + 38, "Helvetica Neue", 11, fg, "bold", 1.5, 'text-anchor="middle"'))
+        b.append(f'<rect x="{x + 12}" y="{top + 48}" width="{sw - 24}" height="1.5" fill="{fg}"/>')
+        b.append(vt(name, x + 31, bot - 14, 14.5, fg, "bold", 0.8))
+        b.append(vt(tag, x + 55, bot - 14, 10.5, fg, "500", 3))
+    b.append(f'<rect x="0" y="{bot}" width="{w}" height="{h - bot}" fill="url(#haz)"/>')
+    b.append(f'<rect x="0" y="{bot}" width="{w}" height="3" fill="{ink}"/>')
+    doc = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}"><defs>'
+           '<pattern id="haz" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
+           f'<rect width="40" height="40" fill="{haz}"/><rect width="20" height="40" fill="{ink}"/></pattern></defs>'
+           f'{"".join(b)}</svg>')
+    out = OUT / "shelf.png"
+    with tempfile.TemporaryDirectory() as d:
+        src = pathlib.Path(d) / "shelf.svg"
+        src.write_text(doc)
+        subprocess.run(["rsvg-convert", "-w", str(w * 2), str(src), "-o", str(out)], check=True)
+    subprocess.run(["exiftool", "-q", "-all=", "-overwrite_original", str(out)], check=True)
 
 
 def build_bar(name, label, right=""):
