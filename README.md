@@ -9,9 +9,7 @@
   <img src="https://img.shields.io/badge/Home_lab-UniFi_·_TrueNAS_·_HA-5ff3ff?style=for-the-badge&logo=homeassistant&logoColor=5ff3ff&labelColor=070b2e" alt="Home lab: UniFi, TrueNAS, Home Assistant">
 </p>
 
-For gamers, this is a golden age of childhood wishes coming true. Software's been my day job for 18 years. Now I use it to build the ports I wanted as a kid: Sonic CD as a native Saturn game, Snatcher's English cast on the same console. I'm a dad in a house full of gamers, so one burned disc pleases my inner kid and impresses my actual kids. Chicken soup for the soul.
-
-Skeptics, I see you. Yes, that's a story aimed at your heart. Here's the rest: most of the code is AI-assisted. The judgment, the testing on real hardware and the call on whether it still feels like the original are mine. These projects exist because of spare hardware, spare evenings and ADHD. Huzzah.
+I've done software for a living for 18 years. The rest of the time I build stuff I wanted as a kid, like Sonic CD running natively on a Saturn. My kids think it's cool, which is the best review I get. Code's mostly AI-assisted. The judgment and the real-hardware testing are mine. Spare evenings, spare hardware, ADHD.
 
 <img src="assets/bar-lineup.svg" width="100%" alt="Channel lineup">
 
