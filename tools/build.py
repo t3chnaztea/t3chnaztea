@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the profile art: the guide hero, channel cards, section bars and the sign-off.
+"""Build the profile art: the guide hero, project cards and section bars.
 
 Everything renders locally and gets committed. No services, no Actions.
 
@@ -238,33 +238,6 @@ def build_bar(name, label, right=""):
     (OUT / f"bar-{name}.svg").write_text(svg(960, 56, body, chars, title=label.lower()))
 
 
-def build_signoff():
-    """SMPTE-style bars with the sign-off card."""
-    w, h = 960, 300
-    top = ["#c0c0c0", "#c0c000", "#00c0c0", "#00c000", "#c000c0", "#c00000", "#0000c0"]
-    mid = ["#0000c0", "#131313", "#c000c0", "#131313", "#00c0c0", "#131313", "#c0c0c0"]
-    bw = w / 7
-    parts = []
-    for i, c in enumerate(top):
-        parts.append(f'<rect x="{i * bw:.2f}" y="0" width="{bw + 1:.2f}" height="200" fill="{c}"/>')
-    for i, c in enumerate(mid):
-        parts.append(f'<rect x="{i * bw:.2f}" y="200" width="{bw + 1:.2f}" height="24" fill="{c}"/>')
-    low = [("#00214c", 1.25), ("#ffffff", 1.25), ("#32006a", 1.25), ("#131313", 3.25)]
-    x = 0.0
-    for c, units in low:
-        parts.append(f'<rect x="{x:.2f}" y="224" width="{units * bw + 1:.2f}" height="76" fill="{c}"/>')
-        x += units * bw
-    line1 = "THIS CONCLUDES OUR"
-    line2 = "BROADCAST DAY"
-    box_w = 620
-    parts.append(f'<rect x="{(w - box_w) / 2}" y="44" width="{box_w}" height="112" fill="#000" opacity=".82"/>')
-    parts.append(text(line1, (w - width(line1, 4)) / 2, 62, 4, WHITE))
-    parts.append(text(line2, (w - width(line2, 4)) / 2, 110, 4, YELLOW))
-    parts.append(f'<rect width="{w}" height="{h}" fill="url(#scan)"/>')
-    parts.append(f'<rect width="{w}" height="{h}" fill="url(#vig)"/>')
-    (OUT / "signoff.svg").write_text(svg(w, h, "".join(parts), set(line1 + line2), title="this concludes our broadcast day"))
-
-
 # (slug, channel, title, tag, source image, crop gravity)
 CARDS = [
     ("sonic-cd-saturn", "02", "SONIC CD", "SATURN", "sonic-social.png", "center"),
@@ -287,7 +260,7 @@ def build_card(src_dir, tmp, slug, ch, title, tag, image, gravity):
         check=True,
     )
     data = base64.b64encode(shot.read_bytes()).decode()
-    chars = set(("CH " + ch + title + tag).upper())
+    chars = set((title + tag).upper())
     tag_w = width(tag, 3) + 32
     body = (
         f'<rect width="{w}" height="{h}" fill="{NAVY}"/>'
@@ -296,9 +269,8 @@ def build_card(src_dir, tmp, slug, ch, title, tag, image, gravity):
         f'<rect y="{head}" width="{w}" height="{h - head}" fill="url(#vig)"/>'
         f'<rect width="{w}" height="{head}" fill="{GRID}"/>'
         f'<rect y="{head - 6}" width="{w}" height="6" fill="{YELLOW}"/>'
-        f'<rect x="0" y="0" width="216" height="{head - 6}" fill="{GRID_HI}"/>'
-        + text("CH " + ch, 20, 24, 6, YELLOW)
-        + text(title, 240, 30, 5, WHITE)
+        f'<rect x="0" y="0" width="12" height="{head - 6}" fill="{MAGENTA}"/>'
+        + text(title, 32, 30, 5, WHITE)
         + f'<rect x="{w - tag_w - 20}" y="{h - 64}" width="{tag_w}" height="44" fill="{MAGENTA}"/>'
         + text(tag, w - tag_w - 20 + 16, h - 64 + 11, 3, WHITE)
         + f'<rect x="3" y="3" width="{w - 6}" height="{h - 6}" fill="none" stroke="#000" stroke-width="6"/>'
@@ -320,10 +292,9 @@ def main():
             raise SystemExit(f"missing {tool}")
     OUT.mkdir(exist_ok=True)
     build_hero()
-    build_bar("lineup", "CHANNEL LINEUP", "PRIME TIME")
-    build_bar("now", "NOW AIRING", "WHAT I'M ON")
-    build_bar("afterdark", "AFTER DARK", "HOME LAB BLOCK")
-    build_signoff()
+    build_bar("lineup", "PROJECTS")
+    build_bar("now", "NOW")
+    build_bar("afterdark", "HOME LAB")
     if args.src:
         with tempfile.TemporaryDirectory() as d:
             for card in CARDS:

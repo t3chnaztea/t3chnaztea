@@ -11,50 +11,50 @@
 
 I've done software for a living for 18 years. The rest of the time I build stuff I wanted as a kid, like Sonic CD running natively on a Saturn. My kids think it's cool, which is the best review I get. Most of the code is AI work. The goal is to keep the artistic intent intact, and I test on real hardware. Spare evenings, spare hardware, ADHD.
 
-<img src="assets/bar-lineup.svg" width="100%" alt="Channel lineup">
+<img src="assets/bar-lineup.svg" width="100%" alt="Projects">
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/t3chnaztea/sonic-cd-saturn"><img src="assets/card-sonic-cd-saturn.png" width="100%" alt="Channel 02: Sonic CD for Sega Saturn, unofficial fan port"></a><br>
+<a href="https://github.com/t3chnaztea/sonic-cd-saturn"><img src="assets/card-sonic-cd-saturn.png" width="100%" alt="Sonic CD for Sega Saturn, unofficial fan port"></a><br>
 <b><a href="https://github.com/t3chnaztea/sonic-cd-saturn">Sonic CD for Sega Saturn</a></b><br>
 <sub>The 1993 game as a native Saturn port. Game logic rewritten in C, no Sega CD emulation. 7 zones, 4 eras, both endings. A player beat it on a burned CD-R in a Model 1. Patch it from your own discs in the browser. <a href="https://github.com/t3chnaztea/sonic-cd-saturn/releases/tag/v0.083">v0.083</a></sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/t3chnaztea/snatcher-saturn"><img src="assets/card-snatcher-saturn.png" width="100%" alt="Channel 03: Snatcher for Sega Saturn. Mika at JUNKER headquarters."></a><br>
+<a href="https://github.com/t3chnaztea/snatcher-saturn"><img src="assets/card-snatcher-saturn.png" width="100%" alt="Snatcher for Sega Saturn. Mika at JUNKER headquarters."></a><br>
 <b><a href="https://github.com/t3chnaztea/snatcher-saturn">Snatcher for Sega Saturn</a></b><br>
 <sub>The English Sega CD edition, running as a Saturn game. All 1,162 voice cues and all 20 audio tracks match the original disc. Stunner light gun on port 2. All 3 acts finished in Beetle Saturn. A real Saturn is next. <a href="https://t3chnaztea.github.io/snatcher-saturn/">Patch your disc</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/t3chnaztea/snatcher-uncut-segacd"><img src="assets/card-snatcher-uncut-segacd.png" width="100%" alt="Channel 04: Snatcher Patcher. Outer Heaven patrons in restored costumes."></a><br>
+<a href="https://github.com/t3chnaztea/snatcher-uncut-segacd"><img src="assets/card-snatcher-uncut-segacd.png" width="100%" alt="Snatcher Patcher. Outer Heaven patrons in restored costumes."></a><br>
 <b><a href="https://github.com/t3chnaztea/snatcher-uncut-segacd">Snatcher Patcher</a></b><br>
 <sub>Put back what the Sega CD cut. 12 choices: the PC Engine gore, the Outer Heaven cameos, the Japanese dates. The default build runs on my Genesis Model 2 with a Mega EverDrive Pro. Bring your own disc dump.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://spitetv.com"><img src="assets/card-spitetv.png" width="100%" alt="Channel 05: SpiteTV. A channel guide of a Plex library on Apple TV."></a><br>
+<a href="https://spitetv.com"><img src="assets/card-spitetv.png" width="100%" alt="SpiteTV. A channel guide of a Plex library on Apple TV."></a><br>
 <b><a href="https://spitetv.com">SpiteTV</a></b><br>
 <sub>Your Plex, Jellyfin or Emby library as '90s cable. Flip around and watch whatever's on. Free on the App Store for Apple TV. No subscription, nothing to install on your server.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/t3chnaztea/port-any-game-anywhere"><img src="assets/card-port-any-game-anywhere.png" width="100%" alt="Channel 06: Port Any Game Anywhere. The Switchboard example game."></a><br>
+<a href="https://github.com/t3chnaztea/port-any-game-anywhere"><img src="assets/card-port-any-game-anywhere.png" width="100%" alt="Port Any Game Anywhere. The Switchboard example game."></a><br>
 <b><a href="https://github.com/t3chnaztea/port-any-game-anywhere">Port Any Game Anywhere</a></b><br>
 <sub>The process behind the Sonic CD port, as an agent skill. Plan the work, guide the agent, then check that the port still feels like the original. Development preview.</sub>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/t3chnaztea/batocera-toolbox"><img src="assets/card-batocera-toolbox.png" width="100%" alt="Channel 07: Batocera Toolbox main menu."></a><br>
+<a href="https://github.com/t3chnaztea/batocera-toolbox"><img src="assets/card-batocera-toolbox.png" width="100%" alt="Batocera Toolbox main menu."></a><br>
 <b><a href="https://github.com/t3chnaztea/batocera-toolbox">Batocera Toolbox</a></b><br>
 <sub>A gamepad-driven menu for the arcade cabinet: backup and restore, ROM audit, 1G1R dedup, version-aware BIOS check, shaders, run-ahead, crash logs. <a href="https://github.com/t3chnaztea/batocera-toolbox/releases/tag/v0.4.2">v0.4.2</a></sub>
 </td>
 </tr>
 </table>
 
-<img src="assets/bar-now.svg" width="100%" alt="Now airing">
+<img src="assets/bar-now.svg" width="100%" alt="Now">
 
-| Now airing | Coming up next |
+| Now | Next |
 |---|---|
 | **Sonic CD v0.084**, a MiSTer prerelease. 217 full checks passed in software. Nobody's run it on a console yet. | **Snatcher on a real Saturn**, captured to video. |
 | **Night Trap v0.1.0-rc1** for Saturn. All 95 Augers caught in Beetle Saturn. No console run yet. | **Night Trap on a real Saturn**, with a SAROO. |
@@ -62,7 +62,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 
 <sub>Updated by hand. Last change: Dec 6, 2026.</sub>
 
-<img src="assets/bar-afterdark.svg" width="100%" alt="After dark: the home lab block">
+<img src="assets/bar-afterdark.svg" width="100%" alt="Home lab">
 
 <details>
 <summary><b>The rack</b>: network, server, smart home</summary>
@@ -98,7 +98,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
    |____________________|
 ```
 
-- **[batocera-toolbox](https://github.com/t3chnaztea/batocera-toolbox)**: The gamepad menu on channel 07.
+- **[batocera-toolbox](https://github.com/t3chnaztea/batocera-toolbox)**: The gamepad menu from the projects above.
 - **[batocera-skills](https://github.com/t3chnaztea/batocera-skills)**: Run the cabinet with a coding agent: SSH ops, ROM and gamelist curation, shaders and bezels, tuning, maintenance.
 - **[batocera-holidays](https://github.com/t3chnaztea/batocera-holidays)**: Seasonal ROM rotation. Themed games come out of hiding in season so attract mode shows them, then go back.
 
@@ -127,9 +127,5 @@ Each one teaches a coding agent a job I do myself. Most ship as a Claude Code pl
 - **[fastfetch-macos-gradient-hud](https://github.com/t3chnaztea/fastfetch-macos-gradient-hud)**: A macOS fastfetch HUD with gradient usage bars, a rainbow volume meter and now-playing. One cached call, six live readings.
 
 </details>
-
-<p align="center">
-  <img src="assets/signoff.svg" width="100%" alt="SMPTE color bars with the card: This concludes our broadcast day.">
-</p>
 
 <p align="center"><sub>No trackers, no GitHub Actions. The art on this page is built locally by <a href="tools/build.py"><code>tools/build.py</code></a>.</sub></p>
