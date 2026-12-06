@@ -277,7 +277,7 @@ def build_card(src_dir, tmp, slug, ch, title, tag, image, gravity):
     )
     card_svg = tmp / f"card-{slug}.svg"
     card_svg.write_text(svg(w, h, body, chars))
-    out = OUT / f"card-{slug}.png"
+    out = OUT / f"tile-{slug}.png"
     subprocess.run(["rsvg-convert", "-w", str(w), str(card_svg), "-o", str(out)], check=True)
     subprocess.run(["magick", str(out), "-strip", "-quality", "95", "PNG8:" + str(out)], check=False)
     subprocess.run(["exiftool", "-q", "-all=", "-overwrite_original", str(out)], check=True)
@@ -292,9 +292,9 @@ def main():
             raise SystemExit(f"missing {tool}")
     OUT.mkdir(exist_ok=True)
     build_hero()
-    build_bar("lineup", "PROJECTS")
-    build_bar("now", "NOW")
-    build_bar("afterdark", "HOME LAB")
+    build_bar("projects", "PROJECTS")
+    build_bar("status", "NOW")
+    build_bar("homelab", "HOME LAB")
     if args.src:
         with tempfile.TemporaryDirectory() as d:
             for card in CARDS:
