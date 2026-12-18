@@ -42,7 +42,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/snatcher-uncut-segacd"><img src="assets/tile-snatcher-uncut-segacd.png" width="100%" alt="Snatcher Patcher. Outer Heaven patrons in restored costumes."></a><br>
 <b><a href="https://github.com/t3chnaztea/snatcher-uncut-segacd">Snatcher Patcher</a></b><br>
-<sub>Put back what the Sega CD cut. 12 choices: the PC Engine gore, the Outer Heaven cameos, the Japanese dates. The default build runs on my Genesis Model 2 with a Mega EverDrive Pro. Bring your own disc dump.</sub>
+<sub>Restore content cut from the Sega CD version of Snatcher. 12 choices: the PC Engine gore, the Outer Heaven cameos, the Japanese dates. The default build runs on my Genesis Model 2 with a Mega EverDrive Pro. Bring your own disc dump.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://spitetv.com"><img src="assets/tile-spitetv.png" width="100%" alt="SpiteTV. A channel guide of a Plex library on Apple TV."></a><br>
