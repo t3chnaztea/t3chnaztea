@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="assets/header.png" width="100%" alt="T3CH_NASTY. Retro ports and home lab tools. A shelf of eight spines: Sonic CD (Saturn), Snatcher (Saturn), Night Trap (Saturn), Mario Kart GP 2 (GameCube), Snatcher Patcher (Sega CD), SpiteTV (Apple TV), Retro Port Index (directory), Batocera Toolbox (arcade).">
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/Sega_Saturn-native_ports-ffe14d?style=for-the-badge&labelColor=070b2e" alt="Sega Saturn: native ports">
   <img src="https://img.shields.io/badge/Sega_CD-restorations-5ff3ff?style=for-the-badge&labelColor=070b2e" alt="Sega CD: restorations">
   <img src="https://img.shields.io/badge/Apple_TV-SpiteTV_free-ff4fd8?style=for-the-badge&logo=apple&logoColor=ff4fd8&labelColor=070b2e" alt="Apple TV: SpiteTV, free">
