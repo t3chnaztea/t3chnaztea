@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/Home_lab-UniFi_·_TrueNAS_·_HA-5ff3ff?style=for-the-badge&logo=homeassistant&logoColor=5ff3ff&labelColor=070b2e" alt="Home lab: UniFi, TrueNAS, Home Assistant">
 </p>
 
-I've done software for a living for 18 years. The rest of the time I build stuff I wanted as a kid, like Sonic CD running natively on a Saturn. My kids think it's cool, which is the best review I get. Most of the code is AI work. The goal is to keep the artistic intent intact, and I test on real hardware. Spare evenings, spare hardware, ADHD.
+I've worked in software for 18 years. In my spare time I build things I wanted as a kid, like a version of Sonic CD I could play on my Saturn. My kids think it's cool, which is the best review I get. I use AI to write most of the code. I test the ports on original hardware whenever I can.
 
 <img src="assets/bar-projects.svg" width="100%" alt="Projects">
 
@@ -18,48 +18,48 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/sonic-cd-saturn"><img src="assets/tile-sonic-cd-saturn.png" width="100%" alt="Sonic CD for Sega Saturn, unofficial fan port"></a><br>
 <b><a href="https://github.com/t3chnaztea/sonic-cd-saturn">Sonic CD for Sega Saturn</a></b><br>
-<sub>The 1993 game as a native Saturn port. Game logic rewritten in C, no Sega CD emulation. 7 zones, 4 eras, both endings. A player beat it on a burned CD-R in a Model 1. Patch it from your own discs in the browser. <a href="https://github.com/t3chnaztea/sonic-cd-saturn/releases/tag/v0.083">v0.083</a></sub>
+<sub>I rewrote the game logic in C, so there's no Sega CD emulation. It has all 7 zones, all 4 eras, and both endings. A player finished the game on a burned CD-R in a Model 1. You can patch it from your own discs right in the browser. <a href="https://github.com/t3chnaztea/sonic-cd-saturn/releases/tag/v0.083">v0.083</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/snatcher-saturn"><img src="assets/tile-snatcher-saturn.png" width="100%" alt="Snatcher for Sega Saturn. Mika at JUNKER headquarters."></a><br>
 <b><a href="https://github.com/t3chnaztea/snatcher-saturn">Snatcher for Sega Saturn</a></b><br>
-<sub>The English Sega CD edition, running as a Saturn game. All 1,162 voice cues and all 20 audio tracks match the original disc. Stunner light gun on port 2. All 3 acts finished in Beetle Saturn. A real Saturn is next. <a href="https://t3chnaztea.github.io/snatcher-saturn/">Patch your disc</a></sub>
+<sub>The port uses the English Sega CD release. All 1,162 voice cues and all 20 audio tracks match the original disc. It works with the Stunner light gun on port 2. I finished all 3 acts in Beetle Saturn. I haven't tested it on a Saturn yet. <a href="https://t3chnaztea.github.io/snatcher-saturn/">Patch your disc</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/night-trap-saturn"><img src="assets/tile-night-trap-saturn.png" width="100%" alt="Night Trap for Sega Saturn. The entryway camera."></a><br>
 <b><a href="https://github.com/t3chnaztea/night-trap-saturn">Night Trap for Sega Saturn</a></b><br>
-<sub>The Sega CD 32X edition as a native Saturn port. Your two discs supply the footage and the voices. All 95 Augers caught in Beetle Saturn. A real Saturn is next. <a href="https://t3chnaztea.github.io/night-trap-saturn/">Build your discs</a></sub>
+<sub>Your two Sega CD 32X discs supply the footage and voices. Version 0.1.0 ran on a real Saturn from a CD-R. I caught all 95 Augers in Beetle Saturn with v0.1.1. <a href="https://t3chnaztea.github.io/night-trap-saturn/">Build your discs</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube"><img src="assets/tile-mario-kart-gp2.png" width="100%" alt="Mario Kart Arcade GP 2 in Dolphin. Mario on the Yoshi Park 1 podium."></a><br>
 <b><a href="https://github.com/t3chnaztea/mario-kart-gp2-gamecube">Mario Kart Arcade GP 2 for GameCube</a></b><br>
-<sub>The arcade game on a GameCube. The cabinet's two extra boards are replaced in software. 3 three-lap races passed in Dolphin at 24 MiB. Single player. A real GameCube is next. <a href="https://t3chnaztea.github.io/mario-kart-gp2-gamecube/">Patch your disc</a></sub>
+<sub>I replaced the arcade cabinet's two extra boards in software. I tested a single-player race on a DOL-001 GameCube with CubeODE and Swiss. Hold R to accelerate. <a href="https://t3chnaztea.github.io/mario-kart-gp2-gamecube/">Patch your disc</a></sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/snatcher-uncut-segacd"><img src="assets/tile-snatcher-uncut-segacd.png" width="100%" alt="Snatcher Patcher. Outer Heaven patrons in restored costumes."></a><br>
 <b><a href="https://github.com/t3chnaztea/snatcher-uncut-segacd">Snatcher Patcher</a></b><br>
-<sub>Restore content cut from the Sega CD version of Snatcher. 12 choices: the PC Engine gore, the Outer Heaven cameos, the Japanese dates. The default build runs on my Genesis Model 2 with a Mega EverDrive Pro. Bring your own disc dump.</sub>
+<sub>Restore content cut from the Sega CD version of Snatcher. You get 12 choices, including the PC Engine gore, the Outer Heaven cameos, and the Japanese dates. The default build runs on my Genesis Model 2 with a Mega EverDrive Pro. Bring your own disc dump.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://spitetv.com"><img src="assets/tile-spitetv.png" width="100%" alt="SpiteTV. A channel guide of a Plex library on Apple TV."></a><br>
 <b><a href="https://spitetv.com">SpiteTV</a></b><br>
-<sub>Your Plex, Jellyfin or Emby library as '90s cable. Flip around and watch whatever's on. Free on the App Store for Apple TV. No subscription, nothing to install on your server.</sub>
+<sub>Turn your Plex, Jellyfin or Emby library into '90s cable. Flip through channels and watch whatever's on. It's free on the App Store for Apple TV. There's no subscription and nothing to install on your server.</sub>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/port-any-game-anywhere"><img src="assets/tile-port-any-game-anywhere.png" width="100%" alt="Port Any Game Anywhere. The Switchboard example game."></a><br>
 <b><a href="https://github.com/t3chnaztea/port-any-game-anywhere">Port Any Game Anywhere</a></b><br>
-<sub>The process behind the Sonic CD port, as an agent skill. Plan the work, guide the agent, then check that the port still feels like the original. Development preview.</sub>
+<sub>I turned the process I used for Sonic CD into a skill for coding agents. You plan the work, guide the agent, then check that the port still feels like the original. It's a development preview.</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/batocera-toolbox"><img src="assets/tile-batocera-toolbox.png" width="100%" alt="Batocera Toolbox main menu."></a><br>
 <b><a href="https://github.com/t3chnaztea/batocera-toolbox">Batocera Toolbox</a></b><br>
-<sub>A gamepad-driven menu for the arcade cabinet: backup and restore, ROM audit, 1G1R dedup, version-aware BIOS check, shaders, run-ahead, crash logs. <a href="https://github.com/t3chnaztea/batocera-toolbox/releases/tag/v0.4.2">v0.4.2</a></sub>
+<sub>I can back up my cabinet, check ROMs and BIOS files, change shaders and read crash logs without reaching for a keyboard. <a href="https://github.com/t3chnaztea/batocera-toolbox/releases/tag/v0.4.2">v0.4.2</a></sub>
 </td>
 </tr>
 </table>
@@ -78,11 +78,11 @@ I've done software for a living for 18 years. The rest of the time I build stuff
  '-------------------------------------------------'
 ```
 
-- **[unifi-skills](https://github.com/t3chnaztea/unifi-skills)**: Run a UniFi network over its local API: auth, zone-based firewall, the slow Wi-Fi diagnostic ladder, client and VLAN moves, your own site map.
-- **[dell-ipmi-fan-control](https://github.com/t3chnaztea/dell-ipmi-fan-control)**: Temperature-based IPMI fan control for Dell PowerEdge. Quiet your R-series in a closet.
-- **[arr-stack-skills](https://github.com/t3chnaztea/arr-stack-skills)**: Run Radarr and Sonarr with a coding agent: quality profiles, the setting behind endless upgrade storms, the search-to-import chain, and the grabs that make your player transcode.
+- **[unifi-skills](https://github.com/t3chnaztea/unifi-skills)**: Map your UniFi network, troubleshoot slow Wi-Fi and manage VLANs and firewall rules through the local API.
+- **[dell-ipmi-fan-control](https://github.com/t3chnaztea/dell-ipmi-fan-control)**: Adjusts fan speed on Dell PowerEdge servers as the temperature changes.
+- **[arr-stack-skills](https://github.com/t3chnaztea/arr-stack-skills)**: Trace a download from search to import in Radarr or Sonarr. Check why a movie keeps getting replaced or why Plex has to transcode it.
 - **[plex-preroll-roulette](https://github.com/t3chnaztea/plex-preroll-roulette)**: Weighted-random Plex pre-rolls. Every so often you get an FBI warning before the movie.
-- **[home-assistant-skills](https://github.com/t3chnaztea/home-assistant-skills)**: Run Home Assistant with a coding agent: connection doctrine, instance mapping, verified automations, price- and LLM-driven triggers.
+- **[home-assistant-skills](https://github.com/t3chnaztea/home-assistant-skills)**: Map your Home Assistant setup, check automations and build triggers based on prices or language model responses.
 
 </details>
 
@@ -101,8 +101,8 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 ```
 
 - **[batocera-toolbox](https://github.com/t3chnaztea/batocera-toolbox)**: The gamepad menu from the projects above.
-- **[batocera-skills](https://github.com/t3chnaztea/batocera-skills)**: Run the cabinet with a coding agent: SSH ops, ROM and gamelist curation, shaders and bezels, tuning, maintenance.
-- **[batocera-holidays](https://github.com/t3chnaztea/batocera-holidays)**: Seasonal ROM rotation. Themed games come out of hiding in season so attract mode shows them, then go back.
+- **[batocera-skills](https://github.com/t3chnaztea/batocera-skills)**: Manage ROMs and game lists over SSH. Adjust shaders, bezels and performance settings.
+- **[batocera-holidays](https://github.com/t3chnaztea/batocera-holidays)**: Seasonal games appear in attract mode for the holidays. They go back into hiding afterward.
 
 </details>
 
@@ -125,7 +125,7 @@ Each one teaches a coding agent a job I do myself. Most ship as a Claude Code pl
 <details>
 <summary><b>PlayStation and macOS</b></summary>
 
-- **[awesome-psnstats](https://github.com/t3chnaztea/awesome-psnstats)**: Export your PS4/PS5 play history to CSV/JSON and get an LLM-ready taste profile. Local-first. Your NPSSO never leaves your machine (`pipx install awesome-psnstats`).
-- **[fastfetch-macos-gradient-hud](https://github.com/t3chnaztea/fastfetch-macos-gradient-hud)**: A macOS fastfetch HUD with gradient usage bars, a rainbow volume meter and now-playing. One cached call, six live readings.
+- **[awesome-psnstats](https://github.com/t3chnaztea/awesome-psnstats)**: Export your PS4 and PS5 play history as CSV or JSON. Your NPSSO token stays on your Mac or PC. Install with `pipx install awesome-psnstats`.
+- **[fastfetch-macos-gradient-hud](https://github.com/t3chnaztea/fastfetch-macos-gradient-hud)**: Displays live Mac stats in fastfetch, including volume and the current track.
 
 </details>
