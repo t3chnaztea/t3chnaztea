@@ -67,7 +67,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 <img src="assets/bar-homelab.svg" width="100%" alt="Home lab">
 
 <details>
-<summary><b>The rack</b>: network, server, smart home</summary>
+<summary><b>Networking, servers and home automation</b></summary>
 
 ```
  .-------------------------------------------------.
@@ -87,7 +87,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 </details>
 
 <details>
-<summary><b>The cabinet</b>: Batocera</summary>
+<summary><b>Batocera</b></summary>
 
 ```
     ____________________
@@ -107,7 +107,7 @@ I've done software for a living for 18 years. The rest of the time I build stuff
 </details>
 
 <details>
-<summary><b>Agent skills</b>: for coding agents</summary>
+<summary><b>Coding agent skills</b></summary>
 
 Each one teaches a coding agent a job I do myself. Most ship as a Claude Code plugin too.
 
@@ -123,11 +123,9 @@ Each one teaches a coding agent a job I do myself. Most ship as a Claude Code pl
 </details>
 
 <details>
-<summary><b>Odds and ends</b>: PlayStation, desktop</summary>
+<summary><b>PlayStation and macOS</b></summary>
 
 - **[awesome-psnstats](https://github.com/t3chnaztea/awesome-psnstats)**: Export your PS4/PS5 play history to CSV/JSON and get an LLM-ready taste profile. Local-first. Your NPSSO never leaves your machine (`pipx install awesome-psnstats`).
 - **[fastfetch-macos-gradient-hud](https://github.com/t3chnaztea/fastfetch-macos-gradient-hud)**: A macOS fastfetch HUD with gradient usage bars, a rainbow volume meter and now-playing. One cached call, six live readings.
 
 </details>
-
-<p align="center"><sub>No trackers, no GitHub Actions. The art on this page is built locally by <a href="tools/build.py"><code>tools/build.py</code></a>.</sub></p>
