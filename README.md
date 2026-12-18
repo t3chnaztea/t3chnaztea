@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.png" width="100%" alt="T3CH_NASTY. Retro ports and home lab tools. A shelf of eight spines: Sonic CD (Saturn), Snatcher (Saturn), Night Trap (Saturn), Mario Kart GP 2 (GameCube), Snatcher Patcher (Sega CD), SpiteTV (Apple TV), Port Any Game (skill), Batocera Toolbox (arcade).">
+  <img src="assets/header.png" width="100%" alt="T3CH_NASTY. Retro ports and home lab tools. A shelf of eight spines: Sonic CD (Saturn), Snatcher (Saturn), Night Trap (Saturn), Mario Kart GP 2 (GameCube), Snatcher Patcher (Sega CD), SpiteTV (Apple TV), Retro Port Index (directory), Batocera Toolbox (arcade).">
 </p>
 
 <p align="center">
@@ -52,9 +52,9 @@ I've worked in software for 18 years. In my spare time I build things I wanted a
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/t3chnaztea/port-any-game-anywhere"><img src="assets/tile-port-any-game-anywhere.png" width="100%" alt="Port Any Game Anywhere. The Switchboard example game."></a><br>
-<b><a href="https://github.com/t3chnaztea/port-any-game-anywhere">Port Any Game Anywhere</a></b><br>
-<sub>I turned the process I used for Sonic CD into a skill for coding agents. You plan the work, guide the agent, then check that the port still feels like the original. It's a development preview.</sub>
+<a href="https://t3chnaztea.github.io/retro-port-index/"><img src="assets/tile-retro-port-index.png" width="100%" alt="Retro Port Index. Browse ports by console or handheld."></a><br>
+<b><a href="https://t3chnaztea.github.io/retro-port-index/">Retro Port Index</a></b><br>
+<sub>I keep a list of fan ports for consoles and handhelds. Each entry links to the project and tells you which game files you need. I include hardware test results when I can find them. <a href="https://github.com/t3chnaztea/retro-port-index">GitHub</a> · <a href="https://t3chnaztea.github.io/retro-port-index/credits.html">Photo credits</a></sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/t3chnaztea/batocera-toolbox"><img src="assets/tile-batocera-toolbox.png" width="100%" alt="Batocera Toolbox main menu."></a><br>

@@ -144,7 +144,7 @@ SHELF = [
     ("MARIO KART GP 2", "GAMECUBE"),
     ("SNATCHER PATCHER", "SEGA CD"),
     ("SPITETV", "APPLE TV"),
-    ("PORT ANY GAME", "SKILL"),
+    ("RETRO PORT INDEX", "DIRECTORY"),
     ("BATOCERA TOOLBOX", "ARCADE"),
 ]
 
@@ -214,7 +214,7 @@ CARDS = [
     ("mario-kart-gp2", "05", "MARIO KART GP 2", "GAMECUBE", "mk-src.png", "center"),
     ("snatcher-uncut-segacd", "06", "SNATCHER PATCHER", "SEGA CD", "uncut-oh-right.png", "center"),
     ("spitetv", "07", "SPITETV", "FREE", "spite-6.png", "north"),
-    ("port-any-game-anywhere", "08", "PORT ANY GAME", "SKILL", "paga.png", "north"),
+    ("retro-port-index", "08", "RETRO PORT INDEX", "DIRECTORY", "index-shot.png", "north"),
     ("batocera-toolbox", "09", "BATOCERA TOOLBOX", "ARCADE", "bt-main.png", "north"),
 ]
 
